@@ -1,0 +1,38 @@
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+*.tgz
+*.zip
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cache/
+.parcel-cache/
+.next/
+out/
+.vercel/
+.turbo/
+
+# Thumbnails
+Thumbs.db
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Compiled output
+lib/
+es/

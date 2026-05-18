@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Fashion Mirror - Loading</title>
+    <link rel="stylesheet" href="LoadingScreen.css">
+</head>
+<body>
+    <div class="loading-container">
+        <!-- Background Elements -->
+        <div class="background-gradient"></div>
+        <div class="ambient-blur-1"></div>
+        <div class="ambient-blur-2"></div>
+
+        <!-- Main Content -->
+        <div class="loading-content">
+            <!-- Logo/Brand -->
+            <div class="brand-section">
+                <div class="brand-logo">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2" class="logo-circle"/>
+                        <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="1.5" class="logo-circle-inner"/>
+                        <path d="M 35 50 Q 50 35 65 50" fill="none" stroke="currentColor" stroke-width="2" class="logo-path"/>
+                    </svg>
+                </div>
+                <h1 class="brand-title">
+                    <span class="title-word">AI Fashion</span>
+                    <span class="title-word">Mirror</span>
+                </h1>
+            </div>
+
+            <!-- Welcome Phase -->
+            <div class="phase welcome-phase active-phase">
+                <p class="welcome-text">Welcome to Your Personal Fashion Experience</p>
+                <p class="welcome-subtitle">AI-Powered Virtual Try-On</p>
+            </div>
+
+            <!-- Scanning Phase -->
+            <div class="phase scanning-phase">
+                <div class="scanning-container">
+                    <!-- Mirror Frame -->
+                    <div class="mirror-frame">
+                        <!-- Scanning Lines -->
+                        <div class="scanning-lines">
+                            <div class="scan-line scan-line-1"></div>
+                            <div class="scan-line scan-line-2"></div>
+                            <div class="scan-line scan-line-3"></div>
+                        </div>
+
+                        <!-- AI Orbs -->
+                        <div class="ai-orbs">
+                            <div class="orb orb-1"></div>
+                            <div class="orb orb-2"></div>
+                            <div class="orb orb-3"></div>
+                        </div>
+
+                        <!-- Central Glow -->
+                        <div class="central-glow"></div>
+
+                        <!-- Particle System -->
+                        <div class="particles">
+                            <div class="particle particle-1"></div>
+                            <div class="particle particle-2"></div>
+                            <div class="particle particle-3"></div>
+                            <div class="particle particle-4"></div>
+                            <div class="particle particle-5"></div>
+                            <div class="particle particle-6"></div>
+                        </div>
+                    </div>
+
+                    <!-- Scanning Text -->
+                    <div class="scanning-text">
+                        <p class="scanning-title">Initializing AI Analysis</p>
+                        <p class="scanning-status">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Calibrating</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Processing Phase -->
+            <div class="phase processing-phase">
+                <div class="message-section">
+                    <h2 class="processing-title">Preparing Your Personalized Experience</h2>
+                    <p class="processing-subtitle">Building your perfect fashion profile</p>
+                </div>
+
+                <!-- Progress Indicators -->
+                <div class="progress-container">
+                    <!-- Main Progress Bar -->
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                        <div class="progress-shimmer"></div>
+                    </div>
+
+                    <!-- Step Indicators -->
+                    <div class="progress-steps">
+                        <div class="step step-1">
+                            <div class="step-icon">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <p class="step-label">Analysis</p>
+                        </div>
+                        <div class="step step-2">
+                            <div class="step-icon">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M 6 12 L 10 16 L 18 8" fill="none" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <p class="step-label">Profile</p>
+                        </div>
+                        <div class="step step-3">
+                            <div class="step-icon">
+                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M 3 12 L 7 16 L 13 10 M 13 10 L 21 2" fill="none" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <p class="step-label">Ready</p>
+                        </div>
+                    </div>
+
+                    <!-- Percentage Display -->
+                    <div class="percentage-display">
+                        <span class="percent-number">0</span>
+                        <span class="percent-symbol">%</span>
+                    </div>
+                </div>
+
+                <!-- Loading Tips -->
+                <div class="loading-tips">
+                    <p class="tip-text">✨ Curating recommendations just for you</p>
+                </div>
+            </div>
+
+            <!-- Transition Phase -->
+            <div class="phase transition-phase">
+                <div class="transition-content">
+                    <p class="transition-message">Let's begin your journey</p>
+                    <div class="ready-indicator">
+                        <div class="pulse-ring"></div>
+                        <div class="ready-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Accent -->
+        <div class="bottom-accent"></div>
+    </div>
+
+    <!-- Audio Indicator (Optional) -->
+    <div class="sound-toggle">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 3 9 L 7 5 L 7 19 L 3 15 L 1 15 L 1 9 L 3 9" fill="currentColor"/>
+            <path d="M 14 3 Q 16 6 16 12 Q 16 18 14 21" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+    </div>
+
+    <script src="LoadingScreen.js"></script>
+</body>
+</html>
